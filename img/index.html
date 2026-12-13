@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="utility.css">
+    <title>Spotify - Web Player: Listen to Music, Podcasts, and Audiobooks Online</title>
+</head>
+
+<body>
+    <script src="script.js"></script>
+    <div class="container flex bg-black">
+        <div class="left bg-black">
+
+            <div class="home bg-grey rounded m-1 p-1">
+                <div class="logoClose">
+                    <div class="logo"><img class="invert" src="logo.svg" alt="Spotify"></div>
+                    <div class="close">
+                        <img src="close.svg" alt="">
+                    </div>
+                </div>
+
+                <ul>
+                    <li><img class="invert" src="home.svg" alt="Home"> Home</li>
+                    <li><img class="invert" src="search.svg" alt="Search"> Search</li>
+                </ul>
+            </div>
+
+            <div class="library bg-grey rounded m-1 p-1">
+
+                <div class="libraryHeader">
+                    <div class="heading">
+                        <h2>Your Library</h2>
+                    </div>
+                    <div class="createPlaylist">
+                        <li><img class="invert" src="create.svg" alt="Create Playlist">Create</li>
+                    </div>
+                </div>
+
+                <div class="songList">
+                    <ul>
+
+                    </ul>
+                </div>
+
+                <div class="footer">
+                    <div><a href="https://www.spotify.com/in-en/legal/">Legal</a></div>
+                    <div><a href="https://www.spotify.com/in-en/safetyandprivacy/">Safety &amp; Privacy Center</a></div>
+                    <div><a href="https://www.spotify.com/in-en/legal/privacy-policy/">Privacy Policy</a></div>
+                    <div><a href="https://www.spotify.com/in-en/legal/cookies-policy/">Cookies</a></div>
+                    <div><a href="https://www.spotify.com/in-en/legal/privacy-policy/#s3">About Ads</a></div>
+                    <div><a href="https://www.spotify.com/in-en/accessibility/">Accessibility</a></div>
+
+                </div>
+
+            </div>
+
+        </div>
+        <div class="right bg-grey rounded">
+            <div class="header">
+                <div class="navs">
+                    <div class="flex">
+                        <img class="invert hamburger" src="hamburger.svg" alt="">
+
+                        <svg width="1em" height="2em" viewBox="0 0 1024 1024" class="icon" version="1.1"
+                            xmlns="http://www.w3.org/2000/svg">
+                            <path d="M768 903.232l-50.432 56.768L256 512l461.568-448 50.432 56.768L364.928 512z"
+                                fill="#ffffff" />
+                        </svg>
+                        <svg xmlns="http://www.w3.org/2000/svg" class="icon" style="width: 1em;height: 2em;"
+                            version="1.1" viewBox="0 0 1024 1024">
+                            <path
+                                d="M337.024 123.690667a36.266667 36.266667 0 0 0 0 51.285333L674.048 512l-337.024 337.024a36.266667 36.266667 0 0 0 51.285333 51.285333l362.666667-362.666666a36.266667 36.266667 0 0 0 0-51.285334l-362.666667-362.666666a36.266667 36.266667 0 0 0-51.285333 0z"
+                                fill="#ffffff" />
+                        </svg>
+                    </div>
+
+                </div>
+                <div class="button">
+                    <button class="signup">Sign Up</button>
+                    <button class="login">Log in</button>
+                </div>
+            </div>
+            <div class="spotifyPlaylists">
+                <h1>Spotify Playlists</h1>
+                <div class="cardContainer">
+                    <!-- <div data-folder="ncs" class="card">
+                        <div class="play">
+                            <svg width="48" height="48" viewBox="0 0 48 48" fill="none"
+                                xmlns="http://www.w3.org/2000/svg">
+                                <circle cx="24" cy="24" r="24" fill="#1FDF64" />
+                                <path
+                                    d="M19 14.5L35 23.1C35.7 23.5 35.7 24.5 35 24.9L19 33.5C18.1 34 17 33.4 17 32.4V15.6C17 14.6 18.1 14 19 14.5Z"
+                                    fill="black" />
+                            </svg>
+                        </div>
+                        <img src="card1.jpg" alt="Image">
+                        <h2>Love is Blind (Feat. Jung Kook of BTS)</h2>
+                        <p>CODE KUNST, Jung Kook</p>
+                    </div> -->
+                    <!-- <div data-folder="cs" class="card">
+                        <div class="play">
+                            <svg width="48" height="48" viewBox="0 0 48 48" fill="none"
+                                xmlns="http://www.w3.org/2000/svg">
+                                <circle cx="24" cy="24" r="24" fill="#1FDF64" />
+                                <path
+                                    d="M19 14.5L35 23.1C35.7 23.5 35.7 24.5 35 24.9L19 33.5C18.1 34 17 33.4 17 32.4V15.6C17 14.6 18.1 14 19 14.5Z"
+                                    fill="black" />
+                            </svg>
+                        </div>
+                        <img src="https://i.scdn.co/image/ab67616d00001e0208aa982fbce85aa62f0af869" alt="Image">
+                        <h2>Aeroplane - From "Think Indie"</h2>
+                        <p>Paal Dabba</p>
+                    </div> -->
+                    <!-- <div class="card">
+                        <div class="play">
+                            <svg width="48" height="48" viewBox="0 0 48 48" fill="none"
+                                xmlns="http://www.w3.org/2000/svg">
+                                <circle cx="24" cy="24" r="24" fill="#1FDF64" />
+                                <path
+                                    d="M19 14.5L35 23.1C35.7 23.5 35.7 24.5 35 24.9L19 33.5C18.1 34 17 33.4 17 32.4V15.6C17 14.6 18.1 14 19 14.5Z"
+                                    fill="black" />
+                            </svg>
+                        </div>
+                        <img src="https://i.scdn.co/image/ab67616d00001e02d5a957eac4e9a4aeb12f6c5c" alt="Image">
+                        <h2>Luxury</h2>
+                        <p>Cheema Y, Gur Sidhu</p>
+                    </div> -->
+                    <!-- <div class="card">
+                        <div class="play">
+                            <svg width="48" height="48" viewBox="0 0 48 48" fill="none"
+                                xmlns="http://www.w3.org/2000/svg">
+                                <circle cx="24" cy="24" r="24" fill="#1FDF64" />
+                                <path
+                                    d="M19 14.5L35 23.1C35.7 23.5 35.7 24.5 35 24.9L19 33.5C18.1 34 17 33.4 17 32.4V15.6C17 14.6 18.1 14 19 14.5Z"
+                                    fill="black" />
+                            </svg>
+                        </div>
+                        <img src="https://i.scdn.co/image/ab67616d00001e0245fb81a71a4d14daf94751d4" alt="Image">
+                        <h2>FA FA FA (From "O.M: Operation Mole")</h2>
+                        <p>Sai Abhyankkar, Thamizh Aadhavan </p>
+                    </div> -->
+                    <!-- <div class="card">
+                        <div class="play">
+                            <svg width="48" height="48" viewBox="0 0 48 48" fill="none"
+                                xmlns="http://www.w3.org/2000/svg">
+                                <circle cx="24" cy="24" r="24" fill="#1FDF64" />
+                                <path
+                                    d="M19 14.5L35 23.1C35.7 23.5 35.7 24.5 35 24.9L19 33.5C18.1 34 17 33.4 17 32.4V15.6C17 14.6 18.1 14 19 14.5Z"
+                                    fill="black" />
+                            </svg>
+                        </div>
+                        <img src="https://i.scdn.co/image/ab67616d00001e02808701e8fa67333a982a72fd" alt="Image">
+                        <h2>Kya Baat Hai</h2>
+                        <p>Bintu Pabra, Manisha Sharma, Pranjal Dahiya</p>
+                    </div> -->
+                    <!-- <div class="card">
+                        <div class="play">
+                            <svg width="48" height="48" viewBox="0 0 48 48" fill="none"
+                                xmlns="http://www.w3.org/2000/svg">
+                                <circle cx="24" cy="24" r="24" fill="#1FDF64" />
+                                <path
+                                    d="M19 14.5L35 23.1C35.7 23.5 35.7 24.5 35 24.9L19 33.5C18.1 34 17 33.4 17 32.4V15.6C17 14.6 18.1 14 19 14.5Z"
+                                    fill="black" />
+                            </svg>
+                        </div>
+                        <img src="https://i.scdn.co/image/ab67616d00001e027fd27bc5aeea76f6a0d5b3d6" alt="Image">
+                        <h2>Daddy Cool - KING Version (From "KING")</h2>
+                        <p>Sachin-Jigar, Boney M., Arjit Singh, Shilpa Rao</p>
+                    </div> -->
+                    <!-- <div class="card">
+                        <div class="play">
+                            <svg width="48" height="48" viewBox="0 0 48 48" fill="none"
+                                xmlns="http://www.w3.org/2000/svg">
+                                <circle cx="24" cy="24" r="24" fill="#1FDF64" />
+                                <path
+                                    d="M19 14.5L35 23.1C35.7 23.5 35.7 24.5 35 24.9L19 33.5C18.1 34 17 33.4 17 32.4V15.6C17 14.6 18.1 14 19 14.5Z"
+                                    fill="black" />
+                            </svg>
+                        </div>
+                        <img src="https://i.scdn.co/image/ab67616d00001e0288e3cda6d29b2552d4d6bc43" alt="Image">
+                        <h2>Heather</h2>
+                        <p>Conan Gray</p>
+                    </div> -->
+                </div>
+                <div class="playbar">
+                    <div class="seekBar">
+                        <div class="circle">
+
+                        </div>
+                    </div>
+                    <div class="aboveBar">
+                        <div class="songInfo">
+
+                        </div>
+                        <div class="songButtons">
+                            <img id="previous" src="previousBtn.svg" alt="">
+                            <img id="play" src="playBtn.svg" alt="">
+                            <img id="next" src="nextBtn.svg" alt="">
+                        </div>
+
+                        <div class="volumeBtn">
+                            <div class="songTime">
+
+                            </div>
+                            <div class="volume">
+                                <img src="volume.svg" alt="">
+                                <div class="range">
+                                    <input type="range" name="volume" id="volRange">
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+</body>
+
+</html>
